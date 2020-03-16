@@ -6,4 +6,7 @@ and work as an Atlassian Expert in Winterthur. I have a strong interest in Artif
 As an Engineer, it is important that you are both knowledgeable and skilled in your profession. For that you need the ability to analyse (critically), understand and write a scientific article. By choosing this seminar I hope that it I will be able to do it, which automatically help me to excel in my profession. 
 
 # My learning goals
-My learning goal is almost the same as the seminar description: I want to lean how to analyse, understand and write a scientific articles.
+My learning goal is almost the same as the seminar description: 
+* I want to lean how to write a scientific articles effectively and enhance the communication skill.
+* I want to know how to analyse scientific writing critically and which aspect one has to consider while reading an article.
+* I want to be able to criticise and give feedback to technical writers.
